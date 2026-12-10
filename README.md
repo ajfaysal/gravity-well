@@ -1,6 +1,6 @@
 # Gravity Well — a slingshot puzzle
 
-A puzzle & casual game by MD Faysal Howlader ([ajfaysal](https://github.com/ajfaysal)).
+A puzzle & casual game by DevFaysal ([ajfaysal](https://github.com/ajfaysal)).
 
 Drag back from your comet like a slingshot, release, and let gravity do the
 work. Curve around planets, collect the stars, and hit the beacon — in as few
@@ -73,5 +73,5 @@ Full results: [docs/TEST_RESULTS.md](docs/TEST_RESULTS.md)
 
 ## Credits
 
-Design, code, art and sound: MD Faysal Howlader. Built with plain
+Design, code, art and sound: DevFaysal. Built with plain
 JavaScript and Canvas 2D — no engine, no libraries.
