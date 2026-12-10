@@ -1,0 +1,4 @@
+dist/
+video/seg*.mp4
+video/video-only.mp4
+video/sil.mp3

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gravity Well — a slingshot puzzle</title>
+<meta name="description" content="Gravity Well: launch a comet around planets, collect the stars, hit the beacon. A tiny browser puzzle game — no install, no sign-in.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='6' fill='%2322d3ee'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="600"></canvas>
+  <div id="hud">
+    <div class="hud-left"><span id="hud-level">Level 1</span><span id="hud-hint"></span></div>
+    <div class="hud-right">
+      <span id="hud-stars" title="Stars collected"></span>
+      <span id="hud-shots" title="Shots left"></span>
+      <span id="hud-score" title="Score">0</span>
+      <button id="btn-sound" title="Mute (M)">♪</button>
+      <button id="btn-restart" title="Restart level (R)">↻</button>
+      <button id="btn-pause" title="Pause (P)">II</button>
+      <button id="btn-menu" title="Menu (Esc)">☰</button>
+    </div>
+  </div>
+  <div id="overlay"></div>
+</div>
+<script src="src/physics.js"></script>
+<script src="src/levels.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>

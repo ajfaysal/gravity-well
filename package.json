@@ -1,0 +1,1 @@
+{"description":"Gravity Well — a slingshot puzzle for OpenGame Game Jam #1. Static browser game, no dependencies.","license":"MIT","name":"gravity-well","private":true,"scripts":{"serve":"python3 -m http.server 8321","solve":"node scripts/solve.js && node scripts/solve-stars.js","test":"node --test tests/physics.test.js"},"version":"1.0.0"}

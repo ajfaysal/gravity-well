@@ -1,0 +1,18 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,44,&H00FFFFFF,&H000000FF,&H80000000,&H80000000,1,0,0,0,100,100,0,0,1,2,0,2,40,40,60,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:07.12,Default,,0,0,0,,Gravity Well — a slingshot puzzle in deep space
+Dialogue: 0,0:00:07.47,0:00:14.47,Default,,0,0,0,,Twelve levels. One comet. One beacon.
+Dialogue: 0,0:00:14.82,0:00:23.98,Default,,0,0,0,,Aim with a slingshot — the dotted line previews your flight
+Dialogue: 0,0:00:24.33,0:00:31.49,Default,,0,0,0,,Planets pull your comet. Gravity is the tool.
+Dialogue: 0,0:00:31.84,0:00:40.52,Default,,0,0,0,,Stars stay collected, even if a shot fails
+Dialogue: 0,0:00:40.87,0:00:49.11,Default,,0,0,0,,No install. No sign-in. Just you, a comet, and gravity.
